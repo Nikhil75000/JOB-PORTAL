@@ -208,7 +208,7 @@ Base URL: `http://localhost:5011`
 
 ## 👤 Author
 
-**Mitali Singh** — [github.com/mitalis435](https://github.com/mitalis435)
+**Nikhil Sharma**
 
 ---
 
