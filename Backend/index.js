@@ -14,7 +14,7 @@ const app = express();
 app.use((req, res, next) => {
   const allowedOrigins = [
     "http://localhost:5173",
-    "https://job-portal-bay-two-88.vercel.app"
+    "https://job-portal-three-brown-15.vercel.app"
   ];
   const origin = req.headers.origin;
 
